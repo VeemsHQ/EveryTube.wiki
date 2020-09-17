@@ -1,3 +1,5 @@
+# EveryTube Privacy Policy
+
 ## Our Privacy Policy
 
 EveryTube does not sell or share your information with anyone else. EveryTube does not collect any of your personal information.
